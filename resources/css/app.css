@@ -1,0 +1,7 @@
+/* Tailwind CSS v4 Style */
+@import "tailwindcss";
+
+/* Jika kamu ingin menggunakan reset dasar secara eksplisit (Preflight) */
+@import "tailwindcss/preflight" layer(base);
+
+/* Semua utilitas sudah otomatis masuk lewat @import "tailwindcss" */
