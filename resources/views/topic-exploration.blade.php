@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Indonesian AI Discourse - Topic Exploration</title>
+    <title>Wacana AI Indonesia  - Topic Exploration</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
@@ -55,7 +55,7 @@
             <div class="bg-custom-blue p-2 rounded-lg">
                 <i class="fas fa-comment-dots text-white text-lg"></i>
             </div>
-            <span class="text-xl font-bold text-custom-blue">Indonesian AI Discourse</span>
+            <span class="text-xl font-bold text-custom-blue">Wacana AI Indonesia</span>
         </div>
 
         <div class="flex items-center gap-6 ml-auto">
@@ -83,7 +83,7 @@
         <div class="grid grid-cols-12 gap-6">
 
             <div class="col-span-9 bg-white p-8 rounded-[24px] shadow-[0_4px_20px_rgba(0,0,0,0.03)] border border-slate-100 min-h-[600px] relative">
-                <h4 class="text-lg font-bold text-slate-700 mb-6 uppercase tracking-tight">Bubble Chart (LDA) - Topic Distances</h4>
+                <h4 class="text-lg font-bold text-slate-700 mb-6 uppercase tracking-tight">Bubble Chart (LDA) - Jarak Antar Topik</h4>
 
                 <div class="relative w-full h-[500px] bg-[#F1F5F9]/30 rounded-xl overflow-hidden">
                     <div class="bubble bg-[#FDE68A]" style="width: 100px; height: 100px; top: 15%; left: 25%;">Governance<br>12%</div>
@@ -97,7 +97,7 @@
             </div>
 
             <div class="col-span-3 bg-white p-8 rounded-[24px] shadow-[0_4px_20px_rgba(0,0,0,0.03)] border border-slate-100">
-                <h4 class="text-lg font-bold text-slate-700 mb-8 leading-tight">Top Keywords for Selected Topic</h4>
+                <h4 class="text-lg font-bold text-slate-700 mb-8 leading-tight">Kata kunci Teratas untuk Topik yang dipilih</h4>
 
                 <div id="keyword-content">
                     <p class="text-slate-400 text-sm italic mb-6 text-center">Klik pada gelembung topik untuk melihat kata kuncinya.</p>

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Indonesian AI Discourse - Sentiment Analysis</title>
+    <title>IWacana AI Indonesia - Sentiment Analysis</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
@@ -22,7 +22,7 @@
             <div class="bg-custom-blue p-2 rounded-lg">
                 <i class="fas fa-comment-dots text-white text-lg"></i>
             </div>
-            <span class="text-xl font-bold text-custom-blue">Indonesian AI Discourse</span>
+            <span class="text-xl font-bold text-custom-blue">Wacana AI Indonesia</span>
         </div>
 
         <div class="flex items-center gap-6 ml-auto">
@@ -49,8 +49,8 @@
         <div class="grid grid-cols-12 gap-8">
 
             <div class="col-span-8 bg-white p-8 rounded-[24px] shadow-[0_4px_20px_rgba(0,0,0,0.03)] border border-slate-100">
-                <h4 class="text-lg font-bold text-slate-800 mb-2">Sentiment Distribution per Topic</h4>
-                <p class="text-sm text-slate-500 mb-8">Analyzing sentiment breakdown for key discussion areas.</p>
+                <h4 class="text-lg font-bold text-slate-800 mb-2">Distribusi Sentimen per Topik</h4>
+                <p class="text-sm text-slate-500 mb-8">Menganalisis rincian sentimen untuk area diskusi utama.</p>
 
                 <div class="h-[400px]">
                     <canvas id="sentimentStackedBar"></canvas>
@@ -58,8 +58,8 @@
             </div>
 
             <div class="col-span-4 bg-white p-8 rounded-[24px] shadow-[0_4px_20px_rgba(0,0,0,0.03)] border border-slate-100 flex flex-col items-center">
-                <h4 class="text-lg font-bold text-slate-800 self-start mb-2">Public Confidence Score</h4>
-                <p class="text-sm text-slate-500 self-start mb-12">Overall sentiment indicator.</p>
+                <h4 class="text-lg font-bold text-slate-800 self-start mb-2">Score Kepercayaan Masyarakat</h4>
+                <p class="text-sm text-slate-500 self-start mb-12">Indikator sentimen keseluruhan.</p>
 
                 <div class="relative flex items-center justify-center mb-8">
                     <svg class="w-64 h-64 transform -rotate-90">
@@ -70,7 +70,7 @@
                     <span class="absolute text-6xl font-extrabold text-custom-blue">65%</span>
                 </div>
 
-                <p class="text-slate-500 font-medium text-lg">Current Public Confidence</p>
+                <p class="text-slate-500 font-medium text-lg">Kepercayaan masyarakat saat ini</p>
             </div>
 
         </div>

@@ -14,10 +14,10 @@ return new class extends Migration
       Schema::create('comments', function (Blueprint $table) {
         $table->id();
         $table->date('date');
-        $table->string('source'); // Contoh: Kompas.com, Detik.com
-        $table->text('cleaned_comment'); // Hasil pembersihan teks
-        $table->string('topic_label'); // Hasil pemetaan LDA (Job Impact, dll)
-        $table->string('sentiment_label'); // Hasil IndoBERT (Positive, dll)
+        $table->string('source');
+        $table->text('cleaned_comment');
+        $table->string('topic_label');
+        $table->string('sentiment_label'); 
         $table->timestamps();
     });
     }

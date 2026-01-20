@@ -20,7 +20,7 @@ class DataLogController extends Controller
         $query->where('source', $request->source);
     }
 
-    // TAMBAHKAN withQueryString() di sini
+    
     $comments = $query->latest()->paginate(10)->withQueryString();
 
     return view('data-logs', compact('comments'));

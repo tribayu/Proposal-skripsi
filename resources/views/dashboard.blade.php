@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SentiMap - Dashboard Overview</title>
+    <title>Wacana AI Indonesia - Dashboard Overview</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 
@@ -42,7 +42,7 @@
             <div class="bg-custom-blue p-2 rounded-lg">
                 <i class="fas fa-comment-dots text-white text-lg"></i>
             </div>
-            <span class="text-xl font-bold text-custom-blue">Indonesian AI Discourse</span>
+            <span class="text-xl font-bold text-custom-blue">Wacana AI Indonesia</span>
         </div>
 
         <div class="flex items-center gap-6 ml-auto">
